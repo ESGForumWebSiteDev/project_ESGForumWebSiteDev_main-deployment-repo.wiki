@@ -122,15 +122,18 @@
     - endpoint: `/api/business`
     - method: GET
 
+
 [User]
 - プロフィール情報取得 (Get Profile Information)
     - endpoint: /api/profile
     - method: GET
 
+
 [Committee]
 - コミットメンバー取得 (Get Committee Members)
     - endpoint: /api/getMember
     - method: GET
+
 
 [Admin]
 - 管理者チェック (Check if Admin)
