@@ -107,4 +107,8 @@
 - ログアウト
     - endpoint: /api/auth/logout
     - method: POST
+- アクセストークン更新 (Refresh Token)
+    - endpoint: /api/auth/refresh_token
+    - method: POST
+    - request body: `refreshToken`
 ```
