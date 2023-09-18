@@ -111,4 +111,8 @@
     - endpoint: /api/auth/refresh_token
     - method: POST
     - request body: `refreshToken`
+- 新規登録 (Register)
+    - endpoint: /api/auth/register
+    - method: POST
+    - request body: `name`, `affiliation`, `email`, `password`
 ```
