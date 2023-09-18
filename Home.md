@@ -100,11 +100,11 @@
 
 ```markdown
 [Login]
-- ログイン
+- ログイン (Login)
 　　  - endpoint: `/api/auth/login`
 　　  - method: POST
 　　  - request body: `email`, `password`
-- ログアウト
+- ログアウト (Logout)
     - endpoint: /api/auth/logout
     - method: POST
 - アクセストークン更新 (Refresh Token)
