@@ -104,6 +104,5 @@
 　　- endpoint: `/api/auth/login`
 　　- method: POST
 　　- request body:
-  　　- `email`: 사용자 이메일
-  　　- `password`: 사용자 비밀번호
+  　　- `email`, `password`
 ```
