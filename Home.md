@@ -103,8 +103,7 @@
 - ログイン
 　　  - endpoint: `/api/auth/login`
 　　  - method: POST
-　　  - request body:
-  　　  - `email`, `password`
+　　  - request body: `email`, `password`
 - ログアウト
     - endpoint: /api/auth/logout
     - method: POST
