@@ -115,4 +115,25 @@
     - endpoint: /api/auth/register
     - method: POST
     - request body: `name`, `affiliation`, `email`, `password`
+
+
+[Business]
+- ビジネス一覧取得 (Get Business List)
+    - endpoint: `/api/business`
+    - method: GET
+
+[User]
+- プロフィール情報取得 (Get Profile Information)
+    - endpoint: /api/profile
+    - method: GET
+
+[Committee]
+- コミットメンバー取得 (Get Committee Members)
+    - endpoint: /api/getMember
+    - method: GET
+
+[Admin]
+- 管理者チェック (Check if Admin)
+    - endpoint: /api/isAdmin
+    - method: GET
 ```
