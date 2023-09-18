@@ -17,12 +17,7 @@
 ---
 <br>
 
-# 3. 気にしていたとこ
-
----
-<br>
-
-# 4. コア機能
+# 3. コア機能
 - 会員登録/ログイン機能
   - 管理者が登録許可しなければログインできないように実装
 - 投稿機能
@@ -35,18 +30,18 @@
 ---
 <br>
 
-# 5. ERD設計
+# 4. ERD設計
 <img width="1065" alt="erd" src="https://github.com/ESGForumWebSiteDev/project_ESGForumWebSiteDev_main-deployment-repo/assets/55650732/65f62630-1031-40d8-9e2f-895b15c08255">
 
 ---
 <br>
 
-# 6. プロジェクト構造
+# 5. プロジェクト構造
 
 ---
 <br>
 
-# 7. 技術スタック
+# 6. 技術スタック
 
 ### フロントエンド
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -71,7 +66,7 @@
 ---
 <br>
 
-# 9. Git Branch 戦略
+# 7. Git Branch 戦略
 ```markdown
 
 # main
@@ -82,7 +77,7 @@
 ---
 <br>
 
-# 10. Commit Message コンベンション
+# 8. Commit Message コンベンション
 ```markdown
 
 # feat : 新機能のコミット
@@ -101,7 +96,7 @@
 
 ```
 
-# 11. API文書
+# 9. API文書
 
 ```markdown
 
