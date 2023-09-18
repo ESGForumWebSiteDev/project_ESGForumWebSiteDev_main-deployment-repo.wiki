@@ -99,9 +99,11 @@
 # 9. API文書
 
 ```markdown
-[Like]
-- レビューいいねキャンセル
-    - endpoint: /api/review/unlike
-    - body: `review_id`,　`user_id`
-    - method: DELETE
+[Login]
+- ログイン
+　　- endpoint: `/api/auth/login`
+　　- method: POST
+　　- request body:
+  　　- `email`: 사용자 이메일
+  　　- `password`: 사용자 비밀번호
 ```
