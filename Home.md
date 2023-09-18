@@ -105,14 +105,14 @@
 　　  - method: POST
 　　  - request body: `email`, `password`
 - ログアウト (Logout)
-    - endpoint: /api/auth/logout
+    - endpoint: `/api/auth/logout`
     - method: POST
 - アクセストークン更新 (Refresh Token)
-    - endpoint: /api/auth/refresh_token
+    - endpoint: `/api/auth/refresh_token`
     - method: POST
     - request body: `refreshToken`
 - 新規登録 (Register)
-    - endpoint: /api/auth/register
+    - endpoint: `/api/auth/register`
     - method: POST
     - request body: `name`, `affiliation`, `email`, `password`
 
@@ -125,7 +125,7 @@
 
 [User]
 - プロフィール情報取得 (Get Profile Information)
-    - endpoint: /api/profile
+    - endpoint: `/api/profile`
     - method: GET
 
 
