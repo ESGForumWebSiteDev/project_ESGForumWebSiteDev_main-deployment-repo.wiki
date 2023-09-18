@@ -141,58 +141,101 @@
     - method: GET
 
 
-[Statistical data]
-- 総委員会数取得 (Get Total number of committees)
-    - endpoint: `/api/committees/count`
-    - method: GET
-- 総会員数取得 (Get Total number of members)
-    - endpoint: `/api/members/count`
-    - method: GET
+  [Statistical data]
+  - 総委員会数取得 (Get Total number of committees)
+      - endpoint: `/api/committees/count`
+      - method: GET
+
+  - 総会員数取得 (Get Total number of members)
+      - endpoint: `/api/members/count`
+      - method: GET
 
 
-[Committee]
-- 委員会一覧取得 (Get Committee List)
-    - endpoint: `/api/committees`
-    - method: GET
-- 委員会の追加 (Add Comittee)
-    - endpoint: `/api/committees`
-    - method: POST
-    - request body: 
-        - `name` (string): 委員会の名前
-        - `explanation` (string): 委員会の説明
-- 委員会ページ取得 (Get Comittee)
-    - endpoint: `/api/committee/{id}`
-    - method: GET
-- 委員会情報の修正 (Update Comittee)
-    - endpoint: `/api/committee/{id}`
-    - method: PUT
-- 委員会の削除 (Delete Comittee)
-    - endpoint: `/api/committee/{id}`
-    - method: DELETE
+  [Committee]
+  - 委員会一覧取得 (Get Committee List)
+      - endpoint: `/api/committees`
+      - method: GET
+
+  - 委員会の追加 (Add Comittee)
+      - endpoint: `/api/committees`
+      - method: POST
+      - request body: 
+          - `name` (string): 委員会の名前
+          - `explanation` (string): 委員会の説明
+
+  - 委員会ページ取得 (Get Comittee)
+      - endpoint: `/api/committee/{id}`
+      - method: GET
+
+  - 委員会情報の修正 (Update Comittee)
+      - endpoint: `/api/committee/{id}`
+      - method: PUT
+      - request body: 
+          - `name` (string): 委員会の名前
+          - `explanation` (string): 委員会の説明
+
+  - 委員会の削除 (Delete Comittee)
+      - endpoint: `/api/committee/{id}`
+      - method: DELETE
 
 
-[Committee's Member]
-- 委員会の会員一覧取得 (Get Committee's member List)
-    - endpoint: `/api/committee/{id}/members`
-    - method: GET
-- 委員会の会員追加 (Add Committee's member)
-    - endpoint: `/api/committee/{id}/members`
-    - method: POST
-    - request body:
-        - `name` (string): メンバーの名前
-        - `explanation` (string): 会員の説明
-- 委員会の会員修正 (Update Committee's member)
-    - endpoint: `/api/committee/{c_id}/members/{m_id}`
-    - method: PUT
-- 委員会の会員削除 (Delete Committee's member)
-    - endpoint: `/api/committee/{c_id}/members`
-    - method: DELETE
-    - request body: 
-        - `ids`(number[]): 削除するメンバーのID配列
+  [Committee's Member]
+  - 委員会の会員一覧取得 (Get Committee's member List)
+      - endpoint: `/api/committee/{id}/members`
+      - method: GET
+
+  - 委員会の会員追加 (Add Committee's member)
+      - endpoint: `/api/committee/{id}/members`
+      - method: POST
+      - request body:
+          - `name` (string): 会員の名前
+          - `explanation` (string): 会員の説明
+
+  - 委員会の会員修正(委員長の任命) (Update Committee's member)
+      - endpoint: `/api/committee/{c_id}/members/{m_id}`
+      - method: PUT
+
+  - 委員会の会員削除 (Delete Committee's member)
+      - endpoint: `/api/committee/{c_id}/members`
+      - method: DELETE
+      - request body: 
+          - `ids`(number[]): 削除する委員会の会員のID配列
 
 
-[Member]
-- 登録申請者一覧取得
-    - endpoint: `/api/committee/{c_id}/members`
-    - method: DELETE
+  [Forum's Member]
+  - サイト登録申請者一覧取得 (Get Applicant list)
+      - endpoint: `/api/applicants`
+      - method: GET
+
+  - フォーラムの会員一覧取得 (Get Member list)
+      - endpoint: `/api/members`
+      - method: GET
+
+  - フォーラムの会員追加 (Add Member)
+      - endpoint: `/api/members`
+      - method: POST
+      - request body:
+          - `name`(string): 会員の名前
+          - `affiliation`(string): 会員の所属
+
+  - フォーラムの会員の情報修正 (Update Member)
+      - endpoint: `/api/members`
+      - method: PUT
+      - request body:
+          - `id`(integer): 会員番号
+          - `note`(string): 会員のフォーラムでの役職
+
+  - フォーラムの会員削除 (Delete Member)
+      - endpoint: `/api/members`
+      - method: DELETE
+      - request body: 
+          - `ids`(number[]): 削除するフォーラムの会員のID配列
+
+  - サイト登録申請者の登録申請許可 (Approve Applicant)
+      - endpoint: `/api/approval`
+      - method: PUT
+
+  - サイト登録申請者の登録申請拒絶 (Reject Applicant)
+      - endpoint: `/api/rejection`
+      - method: PUT
 ```
