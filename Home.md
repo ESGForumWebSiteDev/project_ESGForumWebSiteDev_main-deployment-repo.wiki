@@ -142,7 +142,7 @@
     - method: GET
 
 
-  [Statistical data]
+  [Statistical data] (管理者権限が必要)
   - 総委員会数取得 (Get Total number of committees)
       - endpoint: `/api/committees/count`
       - method: GET
@@ -152,7 +152,7 @@
       - method: GET
 
 
-  [Committee]
+  [Committee] (管理者権限が必要)
   - 委員会一覧取得 (Get Committee List)
       - endpoint: `/api/committees`
       - method: GET
@@ -180,7 +180,7 @@
       - method: DELETE
 
 
-  [Committee's Member]
+  [Committee's Member] (管理者権限が必要)
   - 委員会の会員一覧取得 (Get Committee's member List)
       - endpoint: `/api/committee/{id}/members`
       - method: GET
@@ -203,7 +203,7 @@
           - `ids`(number[]): 削除する委員会の会員のID配列
 
 
-  [Forum's Member]
+  [Forum's Member] (管理者権限が必要)
   - サイト登録申請者一覧取得 (Get Applicant list)
       - endpoint: `/api/applicants`
       - method: GET
